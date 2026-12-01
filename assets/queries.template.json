@@ -1,0 +1,10 @@
+{
+  "schema_version": "1.0",
+  "description": "Template only. Replace IDs and questions after reading the actual task and graph.",
+  "queries": [
+    {"query_id": "Q1", "question": "Which relations directly involve this concept?", "task_requirement": "REPLACE_TASK_REQUIREMENT_1", "task_quote": "REPLACE_EXACT_TASK_QUOTE_1", "type": "neighbors", "parameters": {"node_id": "REPLACE_WITH_ACTUAL_NODE_ID", "direction": "both"}},
+    {"query_id": "Q2", "question": "What directed evidence connects two actual concepts?", "task_requirement": "REPLACE_TASK_REQUIREMENT_2", "task_quote": "REPLACE_EXACT_TASK_QUOTE_2", "type": "path", "parameters": {"from_node_id": "REPLACE_FROM", "to_node_id": "REPLACE_TO", "max_depth": 3}},
+    {"query_id": "Q3", "question": "What is the evidence and polarity for this relation?", "task_requirement": "REPLACE_TASK_REQUIREMENT_3", "task_quote": "REPLACE_EXACT_TASK_QUOTE_3", "type": "relation", "parameters": {"subject_id": "REPLACE_SUBJECT", "object_id": "REPLACE_OBJECT", "predicate": "outperforms"}},
+    {"query_id": "Q4", "question": "Which entities contain this exact text?", "task_requirement": "REPLACE_TASK_REQUIREMENT_4", "task_quote": "REPLACE_EXACT_TASK_QUOTE_4", "type": "search", "parameters": {"text": "REPLACE_WITH_SOURCE_TERM"}}
+  ]
+}
